@@ -1,0 +1,1 @@
+This project is relate to the article "Using Variable Dwell Time to Accelerate Gaze-Based Web Browsing with Two-Step Selection", published by Taylor & Francis in the International Journal of Human-Computer Interaction on 30 March, 2018, available online: http://www.tandfonline.com/10.1080/10447318.2018.1452351.
